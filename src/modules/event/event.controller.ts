@@ -1,4 +1,4 @@
-
+/// <reference path="../../types/express.d.ts" />
 import { Request, Response, NextFunction } from "express";
 import { eventService, UpdateEventPayload } from "./event.service";
 import AppError from "../../utils/appError";
