@@ -1,3 +1,4 @@
+
 import app from "./app";
 import { pool } from "./config/db";
 import env from "./config/env";
@@ -20,10 +21,4 @@ const startServer = async () => {
     }
 };
 
-
-if (process.env.VERCEL !== "1") {
-    startServer();
-}
-
-
-export default app;
+startServer();
