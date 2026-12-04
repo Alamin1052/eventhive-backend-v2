@@ -1,4 +1,4 @@
-/// <reference path="../types/express.d.ts" />
+
 import { RequestHandler } from "express";
 import { jwtHelpers } from "../utils/jwtHelpers";
 import AppError from "../utils/appError";
